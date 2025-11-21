@@ -1,0 +1,15 @@
+using UnityEngine;
+
+
+
+public class door : MonoBehaviour
+{
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Player"))
+        {
+            inventory.instance.AddSpirit(1);
+            Destroy(gameObject);
+        }
+    }
+}
